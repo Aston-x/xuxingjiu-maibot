@@ -5,9 +5,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-> **状态（2026-11-10）**：QQ 侧已完成最后一轮公开同步。SnowLuma 已转为私有且不再更新，
-> 但 QQ 侧不封禁、不切走；当前是否在线由既有启动器状态决定。Telegram 以并行方式加入，
-> 不会先删除 QQ 链路。
+> **状态（2026-12-23）**：已上线云端精简 Telegram 栈（13 个精选插件 + `memfade 0.4.3` + 本机 GPU 按需加密反向隧道），详见 [`docs/云端精简部署.md`](docs/云端精简部署.md)。QQ 侧保留历史快照不删。
 > Telegram Bot：[`@xuxingjiu_bot`](https://t.me/xuxingjiu_bot)；
 > 项目维护者：[`@jiyi2519`](https://t.me/jiyi2519)。
 

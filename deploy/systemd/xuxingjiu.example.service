@@ -1,0 +1,21 @@
+[Unit]
+Description=Xuxingjiu MaiBot (Telegram Lean Edition)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=<LINUX_USER>
+WorkingDirectory=/home/<LINUX_USER>/xuxingjiu/MaiBot
+EnvironmentFile=/home/<LINUX_USER>/xuxingjiu/xxj.env
+ExecStart=/home/<LINUX_USER>/xuxingjiu/MaiBot/.venv/bin/python bot.py
+Restart=on-failure
+RestartSec=10
+MemoryMax=4G
+TimeoutStopSec=25
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=xuxingjiu
+
+[Install]
+WantedBy=multi-user.target

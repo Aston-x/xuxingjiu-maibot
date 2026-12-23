@@ -6,9 +6,7 @@
 
 [English](README.md) · [中文](README.zh-CN.md)
 
-> **Status (2026-11-10):** the QQ side has received its final public sync. SnowLuma is now
-> private and no longer updated, but the QQ path is retained and is not being cut over;
-> whether it is currently running depends on the existing launcher. Telegram is added in parallel. Maintainer:
+> **Status (2026-12-23):** A lean cloud Telegram stack (13 curated plugins + `memfade 0.4.3` + on-demand encrypted reverse tunnel for local GPU) is now live; see [`docs/云端精简部署.md`](docs/云端精简部署.md). The QQ snapshot is kept untouched for reference. Maintainer:
 > [`@jiyi2519`](https://t.me/jiyi2519). Telegram bot:
 > [`@xuxingjiu_bot`](https://t.me/xuxingjiu_bot).
 
